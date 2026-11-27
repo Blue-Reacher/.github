@@ -1,6 +1,6 @@
 # Blue Reacher
 
-Blue Reacher is a B2B iMessage platform that sends blue-bubble texts from your CRM across the entire funnel, driving 2-3x the reply rate of cold email and higher conversion at every step, with no A2P registration required.
+Blue Reacher is the iMessage platform for sales teams and AI agents: a dedicated blue-bubble line you run from your CRM or from code, with no A2P registration required.
 
 - Website: https://bluereacher.com
 - Documentation: https://docs.bluereacher.com
