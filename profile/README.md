@@ -22,7 +22,7 @@ curl https://api.bluereacher.com/v1/messages \
   }'
 ```
 
-RCS and SMS fallback, delivery and read receipts, typing indicators, reactions, group messages, voice memos, opt-out handling and webhooks are all in the [API reference](https://docs.bluereacher.com).
+SMS fallback, delivery and read receipts, typing indicators, reactions, group messages, voice memos, opt-out handling and webhooks are all in the [API reference](https://docs.bluereacher.com).
 
 ## Questions developers ask
 
